@@ -5,6 +5,7 @@ import '@mantine/core/styles.css'; // Mantine UI styles
 import './index.css'; // Tailwind CSS styles
 import { Toaster } from 'react-hot-toast';
 import toast from 'react-hot-toast';
+import { IconHome, IconUser } from '@tabler/icons-react';
 
 
 ReactDOM.createRoot(document.getElementById('root')).render(
