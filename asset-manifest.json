@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/isha_mern-portfolio/static/css/main.35a044fe.css",
+    "main.js": "/isha_mern-portfolio/static/js/main.d8b49be8.js",
+    "static/js/453.a0eeb167.chunk.js": "/isha_mern-portfolio/static/js/453.a0eeb167.chunk.js",
+    "static/media/Shopping.png": "/isha_mern-portfolio/static/media/Shopping.f65645cc4eb52e5530cb.png",
+    "static/media/Dev.png": "/isha_mern-portfolio/static/media/Dev.d544e07cb242fb036b5e.png",
+    "static/media/Fancy.png": "/isha_mern-portfolio/static/media/Fancy.e95afad58a81763947b0.png",
+    "static/media/isha.jpeg": "/isha_mern-portfolio/static/media/isha.9e864aa2b8e2a2ab652a.jpeg",
+    "static/media/Todo.png": "/isha_mern-portfolio/static/media/Todo.80df956352b547a8d9b7.png",
+    "static/media/Scientificalculator.png": "/isha_mern-portfolio/static/media/Scientificalculator.106a60b24eebff34e50f.png",
+    "static/media/CodeMasterWithVinayak.png": "/isha_mern-portfolio/static/media/CodeMasterWithVinayak.485198eccbe1cce2a435.png",
+    "index.html": "/isha_mern-portfolio/index.html",
+    "main.35a044fe.css.map": "/isha_mern-portfolio/static/css/main.35a044fe.css.map",
+    "main.d8b49be8.js.map": "/isha_mern-portfolio/static/js/main.d8b49be8.js.map",
+    "453.a0eeb167.chunk.js.map": "/isha_mern-portfolio/static/js/453.a0eeb167.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.35a044fe.css",
+    "static/js/main.d8b49be8.js"
+  ]
+}
