@@ -1,38 +1,26 @@
 {
-  "name": "isha-portfolio",
+  "name": "isha_mern-portfolio",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://AishaGoswami.github.io/isha_mern-portfolio",
   "dependencies": {
-    "@emotion/react": "^11.14.0",
-    "@mantine/core": "^8.2.2",
-    "@mantine/form": "^8.1.3",
-    "@mantine/hooks": "^8.2.2",
-    "@tabler/icons-react": "^3.34.1",
-    "@testing-library/dom": "^10.4.0",
+    "@mantine/core": "^8.2.4",
+    "@mantine/hooks": "^8.2.4",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^13.5.0",
-    "@types/jest": "^27.5.2",
-    "@types/node": "^16.18.126",
-    "aos": "^2.3.4",
-    "firebase": "^12.1.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-hot-toast": "^2.5.2",
-    "react-icons": "^5.5.0",
     "react-scripts": "5.0.1",
-    "react-scroll": "^1.9.3",
-    "react-simple-typewriter": "^5.0.1",
-    "react-type-animation": "^3.2.0",
-    "tabler-icons-react": "^1.56.0",
-    "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -53,12 +41,6 @@
     ]
   },
   "devDependencies": {
-    "@types/aos": "^3.0.7",
-    "@types/react": "^19.1.9",
-    "@types/react-dom": "^19.1.7",
-    "@types/react-scroll": "^1.8.10",
-    "autoprefixer": "^10.4.21",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^3.4.17"
+    "gh-pages": "^6.3.0"
   }
 }
