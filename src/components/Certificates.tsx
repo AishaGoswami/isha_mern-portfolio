@@ -64,7 +64,7 @@ const Certificates = () => {
                         {
                           id: 11,
                           title: "HealthCare",
-                          pdf: "Healthcare.pdf",
+                          pdf: "HealthCare.pdf",
                         },
                         {
                           id: 12,
